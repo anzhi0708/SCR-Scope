@@ -1,0 +1,6 @@
+* text=auto
+/android/gradlew text eol=lf
+*.scr binary
+*.ico binary
+*.png binary
+*.jar binary

@@ -2,6 +2,8 @@
 
 A cross-platform, read-only viewer for NovaLCT `.scr` LED screen connection files. SCR Scope displays screen topology, receiving-card wiring, decoded protocol fields and the corresponding hexadecimal bytes in a synchronized workspace.
 
+![SCR Scope on Windows in English dark mode, with synchronized topology, protocol fields and HEX view](docs/screenshots/desktop-dark-en.png)
+
 The application runs on Windows and Android and supports English, Simplified Chinese and Korean, with light and dark themes.
 
 ## Features
